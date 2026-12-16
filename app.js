@@ -10,3 +10,4 @@ app.use(bodyParser.json());
 app.use(eventRoutes);
 
 app.listen(process.env.PORT);
+console.error("DB connection error:", err);
